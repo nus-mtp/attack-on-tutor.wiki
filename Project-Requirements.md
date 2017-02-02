@@ -90,36 +90,32 @@
 16. | Tutors should be able to refer to the interactive whiteboards containing previously answered questions and the respective answers provided by each subgroup. | High
 17. | Tutors should be able to end a battle session. | High
 18. | Tutors should be able to view a summary containing the overall performance of each group over the course of the battle after choosing to end the battle. | High
-19. | Tutors should be able to view their avatars with their chosen customisations. | High
-20. | Tutors should be able to view each student’s avatar with their chosen customisations. | High
+19. | Tutors should be able to view their avatars with their chosen customisations. | Medium
+20. | Tutors should be able to view each student’s avatar with their chosen customisations. | Medium
 ###Students
 | Index. | Description | Priority |
 | --- | --- | --- |
-
-
-1. Tutors should be able to access the system with an IVLE account.
-2. Tutors should be able to create tutorial sessions for their tutorial classes.
-3. Tutors should be able to broadcast live videos to the class using a webcam.
-4. Tutors should be able to broadcast their voice to the class using a microphone.
-5. Tutors should be able to upload documents and images, which will be displayed to students.
-6. Tutors should be able to enter text and draw diagrams in real-time, which will be displayed to students.
-7. Tutors should be able to communicate with the students through text messages.
-8. Tutors should be able to personalise their avatars.
-9. Tutors should be able to set levels of control over the whiteboard.
-
-## Students
-1. Students should be able to access the system with an IVLE account.
-2. Students should be able to join tutorial sessions.
-3. Students should be able to communicate with the rest of the class via textual chat.
-4. Students should be able to upload documents, which will be displayed to the tutor.
-5. Students should be able to upload images, which will be displayed to the tutor.
-6. Students should be able to enter text in real-time, which will be displayed to the tutor.
-7. Students should be able to draw diagrams in real-time, which will be displayed to the tutor.
-8. Students should be able to communicate with other students through text messages.
-9. Students should be able to communicate with the tutor through text messages.
-10. Students should be able to personalise their avatars.
+1. | Students should be able to upload documents and images, which will be displayed to tutors and other students on the interactive whiteboard. | High
+2. | Students should be able to enter text and draw diagrams on the interactive whiteboard in real-time, which will be displayed to tutors and other students. | High
+3. | Students should be able to zoom in and out of the interactive whiteboard. | High
+4. | Students should be able to expand the working space of the interactive whiteboard. | High
+5. | Students should be able to communicate with other students and the tutor through text messages. | High
+6. | Students should be able to view a list of students by name currently active in the battle room. | High
+7. | Students should be able to view who the tutor has directed the question composed on the tutor’s interactive whiteboard to. | High
+8. | Students should have some indication of when the tutor is actively working on the tutor’s interactive whiteboard. | High
+9. | Students should be able to access and utilise their subgroup’s interactive whiteboard while the tutor is actively working on their interactive whiteboard. | High
+10. | Students should be able to submit their answers composed on the interactive whiteboard for the tutor to rank. | High
+11. | Students should have some indication of when the tutor is ranking the answers composed on their interactive whiteboard. | High
+12. | Students should be able to view the rankings given by the tutor for their answers. | High
+13. | Students should be able to view the rankings and the content of the interactive whiteboards of other subgroups within the tutorial after the tutor has finished ranking all of them. | High
+14. | Students should be able to refer to the interactive whiteboards containing previously answered questions and the respective answers provided by each subgroup. | High
+15. | Students should be able to view a summary at the end of the battle session detailing experience gained and levels gained for each respective student within the subgroup. | High
+16. | Students should be able to view the tutor's avatar with their chosen customisations. | Medium
+17. | Students should be able to view each student’s avatar with their chosen customisations within their subgroup. | Medium
 
 # Non-Functional Requirements
-1. Engaging and fun
-2. Easy to use
-3. Responsive whiteboard
+| Index. | Description | Priority |
+| --- | --- | --- |
+1. | Engaging and fun | High
+2. | Easy to use | High
+3. | Responsive whiteboard | High
