@@ -4,15 +4,17 @@
 | Index. | Description | Priority |
 | --- | --- | --- |
 1. | Tutors should be able to access the system with an IVLE account. | High
-2. | Tutors should be able to retrieve experience, levels and avatar preferences gained from previous tutorial sessions.  | High
+2. | Tutors should be able to retrieve experience, levels and avatar preferences gained from previous tutorial sessions.  | Medium
 3. | Tutors should be able to get information about their assigned tutorials and modules from IVLE. | High
 4. | Tutors should be able to get information identifying students in assigned tutorials. | High
+5. | Tutors should be able to receive a notification message upon failure to log in. | High
 ###Students
 | Index. | Description | Priority |
 | --- | --- | --- |
 1. | Students should be able to access the system with an IVLE account. | High
 2. | Students should be able to retrieve experience, levels and avatar preferences gained from previous tutorial sessions. | High
 3. | Students should be able to get information about their assigned tutorials and modules from IVLE. | High
+4. | Students should be able to receive a notification message upon failure to log in. | High
 
 ## Dashboard Page
 ### Tutors
@@ -22,7 +24,7 @@
 2. | Tutors should be able to create tutorial subgroups for their tutorial classes. | High
 3. | Tutors should be able to name and manually assign students to tutorial subgroups. | High
 4. | Tutors should be able to remove students from tutorial subgroups. | High
-5. | Tutors should be able to randomly assign students to tutorial subgroups of a specified size. | High
+5. | Tutors should be able to randomly assign students to tutorial subgroups of a specified size. | Medium
 6. | Tutors should be able to see which tutorial subgroups students are assigned to. | High
 7. | Tutors should be able to delete tutorial subgroups. | High
 8. | Tutors should be able to personalise their avatars. | Medium
@@ -31,7 +33,7 @@
 | Index. | Description | Priority |
 | --- | --- | --- |
 1. | Students should be able to navigate between modules, tutorials and tutorial subgroups. | High
-2. | Students should receive notifications for open lobbies. | High
+2. | Students should receive notifications for open lobbies. | Medium
 3. | Students should be able to join open lobbies. | High
 4. | Students should be able to personalise their avatars. | Medium
 
@@ -40,11 +42,11 @@
 | Index. | Description | Priority |
 | --- | --- | --- |
 1. | Tutors should be able to unlock the lobby for students to join. | High
-2. | Tutors should be able to broadcast live videos to the class using a webcam. | Medium
+2. | Tutors should be able to broadcast live videos to the class using a webcam. | Low
 3. | Tutors should be able to broadcast their voice to the class using a microphone. | Medium
-4. | Tutors should be able to adjust the volume of their live video and audio streams. | Medium
+4. | Tutors should be able to adjust the volume of their live video and audio streams. | Low
 5. | Tutors should be able to mute and unmute their voice to the class when using a microphone. | Medium
-6. | Tutors should be able to turn on and off the broadcast of live video to the class. | Medium
+6. | Tutors should be able to turn on and off the broadcast of live video to the class. | Low
 7. | Tutors should be able to upload documents and images, which will be displayed to students on the interactive whiteboard. | High
 8. | Tutors should be able to enter text and draw diagrams on the interactive whiteboard in real-time, which will be displayed to students. | High
 9. | Tutors should be able to zoom in and out of the interactive whiteboard. | High 
@@ -57,7 +59,7 @@
 ###Students
 | Index. | Description | Priority |
 | --- | --- | --- |
-1. | Students should be able to adjust the volume of the tutor’s live video and audio streaming. | Medium
+1. | Students should be able to adjust the volume of the tutor’s live video and audio streaming. | Low
 2. | Students should be able to communicate with the other students in the lobby and the tutor via textual chat. | High
 3. | Students should be able to upload documents on the interactive whiteboard, which will be displayed to the tutor and other students in the lobby. | High
 4. | Students should be able to upload images on the interactive whiteboard, which will be displayed to the tutor and other students in the lobby. | High
@@ -116,6 +118,7 @@
 # Non-Functional Requirements
 | Index. | Description | Priority |
 | --- | --- | --- |
-1. | Engaging and fun | High
-2. | Easy to use | High
-3. | Responsive whiteboard | High
+1. | Engaging battle system | High
+2. | Responsive whiteboard | High
+3. | Gamification to be intuitive, where users can pick up usage of the system easily | High
+4. | Ease of creation of lobbies | High
