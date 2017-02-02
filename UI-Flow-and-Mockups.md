@@ -32,21 +32,24 @@ This legend provides a breakdown of the colours used to represent each element a
 ![Lobby Student Page #3](https://docs.google.com/drawings/d/1TAF_CwDUlR0Q4EYNQwmNQxxra_fV19cFd_s4sN5rPfc/pub?w=960&h=720)
 
 ##Battle Room Page
-##Tutor
+###Tutor
 ![Login Page #1](https://docs.google.com/drawings/d/1FrrRMFAXbGWojnW8QBG-zra1mA0u7Kw7vwWC0JwIia4/pub?w=960&h=720)
 ![Login Page #2](https://docs.google.com/drawings/d/1PC5TRgSQ9AdijSn7-a4aj5vKwMQgvIgcUeOTerNcJ5o/pub?w=960&h=720)
 ![Login Page #1](https://docs.google.com/drawings/d/1hyetyU1vO1pAZLVf4c1MCp_1Wabu5Eo0Nvij4KIzT7Q/pub?w=960&h=720)
 ![Login Page #2](https://docs.google.com/drawings/d/1iZpbDWcgVpUNpShgyZTDdKgpuVC-deYAIggOPYTVtQ0/pub?w=960&h=720)
 ![Login Page #1](https://docs.google.com/drawings/d/1o7oLIIUpHQe4RAvDkvZaky7BiI1BhFp5aKdsUeGWxL0/pub?w=960&h=720)
 ![Login Page #2](https://docs.google.com/drawings/d/1leDDu3AcUhLgYSoSJ6LC9XAtFSaFDcgu0T8NjXO8SiM/pub?w=960&h=720)
+![Login Page #2](https://docs.google.com/drawings/d/1mAsO3XwCgy9NRNnW_0psuQv5atiCsFJcLDPJBDPwSjg/pub?w=960&h=720)
 ![Login Page #1](https://docs.google.com/drawings/d/12PpZp9-poZOF74yQ7Fc8Ud0mjK7mcR0xP3t_DWcBNL4/pub?w=960&h=720)
 
-![Login Page #2](https://docs.google.com/drawings/d/1yxFhHr4rvhdz2JPsZHrs7AelEI2GF2yZ0SUy_x6iKGM/pub?w=960&h=720)
-![Login Page #1](https://docs.google.com/drawings/d/1cUOHNp-y8On2iTBlFeQa_Z-vkCjogszzWi9NdZuTHbQ/pub?w=960&h=720)
-![Login Page #2](https://docs.google.com/drawings/d/1yxFhHr4rvhdz2JPsZHrs7AelEI2GF2yZ0SUy_x6iKGM/pub?w=960&h=720)
-![Login Page #1](https://docs.google.com/drawings/d/1cUOHNp-y8On2iTBlFeQa_Z-vkCjogszzWi9NdZuTHbQ/pub?w=960&h=720)
-![Login Page #2](https://docs.google.com/drawings/d/1yxFhHr4rvhdz2JPsZHrs7AelEI2GF2yZ0SUy_x6iKGM/pub?w=960&h=720)
-
+###Student
+![Login Page #2](https://docs.google.com/drawings/d/1Iy2JIQksPLBTRGuR-XeaU6gUjiYDtZzF50qiJuFsUM0/pub?w=960&h=720)
+![Login Page #1](https://docs.google.com/drawings/d/1ukEFe3tqN_edmERLHvMQ8iL2cVQWiAn6H9nSgP-106w/pub?w=960&h=720)
+![Login Page #2](https://docs.google.com/drawings/d/1DSgYjgDNWfSyLP-FuHv_TOrL3U3nQSvxtsezUuniNeQ/pub?w=960&h=720)
+![Login Page #1](https://docs.google.com/drawings/d/1uOiQIcj7j1eF56XaOMDkYNMDiwTi8wY8oRt0PMvqqjY/pub?w=960&h=720)
+![Login Page #2](https://docs.google.com/drawings/d/1u3tMyrIJ-iFIPUcW7MoqRg9R9B-6hDrAAMtwBL-S_Hg/pub?w=960&h=720)
+![Login Page #2](https://docs.google.com/drawings/d/1H0mU53oStmSackO2vWp3GaUv8lVAk9_eCahd1M77sTw/pub?w=960&h=720)
+![Login Page #1](https://docs.google.com/drawings/d/1dzXhP7xC_wh8eYTbb_mwOWrjrLVwKROKLXoofDexEkk/pub?w=960&h=720)
 
 
 
