@@ -1,5 +1,10 @@
 # Functional Requirements
-## Tutors
+## Dashboard
+### Tutors
+| Index. | Description | Priority |
+| --- | --- | --- |
+| 1. | Something | High |
+
 1. Tutors should be able to access the system with an IVLE account.
 2. Tutors should be able to create tutorial sessions for their tutorial classes.
 3. Tutors should be able to broadcast live videos to the class using a webcam.
