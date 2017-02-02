@@ -33,13 +33,14 @@ This legend provides a breakdown of the colours used to represent each element a
 
 ##Battle Room Page
 ##Tutor
-![Login Page #1](https://docs.google.com/drawings/d/1cUOHNp-y8On2iTBlFeQa_Z-vkCjogszzWi9NdZuTHbQ/pub?w=960&h=720)
-![Login Page #2](https://docs.google.com/drawings/d/1yxFhHr4rvhdz2JPsZHrs7AelEI2GF2yZ0SUy_x6iKGM/pub?w=960&h=720)
-![Login Page #1](https://docs.google.com/drawings/d/1cUOHNp-y8On2iTBlFeQa_Z-vkCjogszzWi9NdZuTHbQ/pub?w=960&h=720)
-![Login Page #2](https://docs.google.com/drawings/d/1yxFhHr4rvhdz2JPsZHrs7AelEI2GF2yZ0SUy_x6iKGM/pub?w=960&h=720)
-![Login Page #1](https://docs.google.com/drawings/d/1cUOHNp-y8On2iTBlFeQa_Z-vkCjogszzWi9NdZuTHbQ/pub?w=960&h=720)
-![Login Page #2](https://docs.google.com/drawings/d/1yxFhHr4rvhdz2JPsZHrs7AelEI2GF2yZ0SUy_x6iKGM/pub?w=960&h=720)
-![Login Page #1](https://docs.google.com/drawings/d/1cUOHNp-y8On2iTBlFeQa_Z-vkCjogszzWi9NdZuTHbQ/pub?w=960&h=720)
+![Login Page #1](https://docs.google.com/drawings/d/1FrrRMFAXbGWojnW8QBG-zra1mA0u7Kw7vwWC0JwIia4/pub?w=960&h=720)
+![Login Page #2](https://docs.google.com/drawings/d/1PC5TRgSQ9AdijSn7-a4aj5vKwMQgvIgcUeOTerNcJ5o/pub?w=960&h=720)
+![Login Page #1](https://docs.google.com/drawings/d/1hyetyU1vO1pAZLVf4c1MCp_1Wabu5Eo0Nvij4KIzT7Q/pub?w=960&h=720)
+![Login Page #2](https://docs.google.com/drawings/d/1iZpbDWcgVpUNpShgyZTDdKgpuVC-deYAIggOPYTVtQ0/pub?w=960&h=720)
+![Login Page #1](https://docs.google.com/drawings/d/1o7oLIIUpHQe4RAvDkvZaky7BiI1BhFp5aKdsUeGWxL0/pub?w=960&h=720)
+![Login Page #2](https://docs.google.com/drawings/d/1leDDu3AcUhLgYSoSJ6LC9XAtFSaFDcgu0T8NjXO8SiM/pub?w=960&h=720)
+![Login Page #1](https://docs.google.com/drawings/d/12PpZp9-poZOF74yQ7Fc8Ud0mjK7mcR0xP3t_DWcBNL4/pub?w=960&h=720)
+
 ![Login Page #2](https://docs.google.com/drawings/d/1yxFhHr4rvhdz2JPsZHrs7AelEI2GF2yZ0SUy_x6iKGM/pub?w=960&h=720)
 ![Login Page #1](https://docs.google.com/drawings/d/1cUOHNp-y8On2iTBlFeQa_Z-vkCjogszzWi9NdZuTHbQ/pub?w=960&h=720)
 ![Login Page #2](https://docs.google.com/drawings/d/1yxFhHr4rvhdz2JPsZHrs7AelEI2GF2yZ0SUy_x6iKGM/pub?w=960&h=720)
