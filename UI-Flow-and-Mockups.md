@@ -27,19 +27,36 @@ This legend provides a breakdown of the colours used to represent each element a
 
 | ![Dashboard Tutor Page #6](https://docs.google.com/drawings/d/1HI9dMDomuCalfR8pZ_JrpqlhkKz0gTyzzkrG-nQNMBs/pub?w=960&h=720) |
 | --- |
-| Clicking on an existing subgroup opens up this overlay, allowing the tutor to rename, add or remove students from the subgroup, delete the subgroup, and open up the lobby page. |
+| Clicking on an existing subgroup opens up a similar overlay, allowing the tutor to rename, add or remove students from the subgroup, delete the subgroup, and open up the lobby page. |
 
 ###Student
-![Dashboard Student Page #1](https://docs.google.com/drawings/d/1iRKfxtCxsHeg__aQ13FArvvOMb51EO5F3mGj8OpqTa4/pub?w=960&h=720)
+| ![Dashboard Student Page #1](https://docs.google.com/drawings/d/1iRKfxtCxsHeg__aQ13FArvvOMb51EO5F3mGj8OpqTa4/pub?w=960&h=720) |
+| --- |
+| The layout and functionalities are similar to the tutor's dashboard, except the student is only able to join a lobby when the lobby open notification is shown. Clicking on the subgroup when the open lobby notification is up will bring the student to the lobby page. |
 
 ##Lobby Page
 ###Tutor
-![Lobby Tutor Page #1](https://docs.google.com/drawings/d/1kW38kLrduMYvTghWNiRhPFGNY6_6dfXhBCXDDXP2ksA/pub?w=960&h=720)
-![Lobby Tutor Page #2](https://docs.google.com/drawings/d/1ODkc0GWzfBh29aov4ae32LpBPNdJbh5pz_G4NyqIXyc/pub?w=960&h=720)
+| ![Lobby Tutor Page #1](https://docs.google.com/drawings/d/1kW38kLrduMYvTghWNiRhPFGNY6_6dfXhBCXDDXP2ksA/pub?w=960&h=720) |
+| --- |
+| The lobby is initially locked, preventing students from joining and allowing the tutor to set up the lobby. The tutor is able to zoom, upload documents and images to the interactive whiteboard, draw, and insert text before students join to prepare for the discussion. The tutor may choose to mute/unmute, show or hide their webcam feed and may also adjust the volume of their feed. The tutor can also return to the dashboard, which will close the lobby. |
+
+| ![Lobby Tutor Page #2](https://docs.google.com/drawings/d/1ODkc0GWzfBh29aov4ae32LpBPNdJbh5pz_G4NyqIXyc/pub?w=960&h=720) |
+| --- |
+| Unlocking the lobby will allow students to join, and unlock the chat box and student list. Students are shown by name, and the tutor may set the permissions for each student allowing or preventing editing of the interactive whiteboard. Students can request for help from the tutor through the notifications, which are displayed next to their name in the student list to alert the tutor. The tutor can also begin a battle, which will bring the tutor to the battle room page. |
+
 ###Student
-![Lobby Student Page #1](https://docs.google.com/drawings/d/1VNrfw7K4txyCwXJW-Im7Y9RhHrZMEZAHYnjlg6n1afo/pub?w=960&h=720)
-![Lobby Student Page #2](https://docs.google.com/drawings/d/1r4VaffCX_L3lV92VeDhdl-f-KXea80qGP8XUV66JtZM/pub?w=960&h=720)
-![Lobby Student Page #3](https://docs.google.com/drawings/d/1TAF_CwDUlR0Q4EYNQwmNQxxra_fV19cFd_s4sN5rPfc/pub?w=960&h=720)
+
+| ![Lobby Student Page #1](https://docs.google.com/drawings/d/1VNrfw7K4txyCwXJW-Im7Y9RhHrZMEZAHYnjlg6n1afo/pub?w=960&h=720) |
+| --- |
+| Students in the lobby will be able to use the interactive whiteboard with the same functionalities as the tutor, and will be able to adjust the volume of the tutor's webcam feed. Students can also see other student's help requests, and send their own to grab the attention of the tutor. The student is unable to proceed to the battle room page until the tutor has entered one. |
+
+| ![Lobby Student Page #2](https://docs.google.com/drawings/d/1r4VaffCX_L3lV92VeDhdl-f-KXea80qGP8XUV66JtZM/pub?w=960&h=720) |
+| --- |
+| Students without permissions to edit the interactive whiteboard may only zoom in and out of the board. |
+
+| ![Lobby Student Page #3](https://docs.google.com/drawings/d/1TAF_CwDUlR0Q4EYNQwmNQxxra_fV19cFd_s4sN5rPfc/pub?w=960&h=720) |
+| --- |
+| When the tutor starts a battle, the lobby elements will mostly be greyed out except the battle button, to prompt students to proceed to the Battle Room page and join the tutor. |
 
 ##Battle Room Page
 ###Tutor
