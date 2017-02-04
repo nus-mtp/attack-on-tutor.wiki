@@ -50,13 +50,10 @@ This legend provides a breakdown of the colours used to represent each element a
 | --- |
 | Students in the lobby will be able to use the interactive whiteboard with the same functionalities as the tutor, and will be able to adjust the volume of the tutor's webcam feed. Students can also see other student's help requests, and send their own to grab the attention of the tutor. The student is unable to proceed to the battle room page until the tutor has entered one. |
 
-| ![Lobby Student Page #2](https://docs.google.com/drawings/d/1r4VaffCX_L3lV92VeDhdl-f-KXea80qGP8XUV66JtZM/pub?w=960&h=720) |
-| --- |
-| Students without permissions to edit the interactive whiteboard may only zoom in and out of the board. |
-
-| ![Lobby Student Page #3](https://docs.google.com/drawings/d/1TAF_CwDUlR0Q4EYNQwmNQxxra_fV19cFd_s4sN5rPfc/pub?w=960&h=720) |
-| --- |
-| When the tutor starts a battle, the lobby elements will mostly be greyed out except the battle button, to prompt students to proceed to the Battle Room page and join the tutor. |
+| Mockup | Description |
+| --- | --- |
+| ![Lobby Student Page #2](https://docs.google.com/drawings/d/1r4VaffCX_L3lV92VeDhdl-f-KXea80qGP8XUV66JtZM/pub?w=960&h=720) | Students without permissions to edit the interactive whiteboard may only zoom in and out of the board. |
+| ![Lobby Student Page #3](https://docs.google.com/drawings/d/1TAF_CwDUlR0Q4EYNQwmNQxxra_fV19cFd_s4sN5rPfc/pub?w=960&h=720) | When the tutor starts a battle, the lobby elements will mostly be greyed out except the battle button, to prompt students to proceed to the Battle Room page and join the tutor. |
 
 ##Battle Room Page
 ###Tutor
