@@ -57,14 +57,32 @@ This legend provides a breakdown of the colours used to represent each element a
 
 ##Battle Room Page
 ###Tutor
-![Login Page #1](https://docs.google.com/drawings/d/1FrrRMFAXbGWojnW8QBG-zra1mA0u7Kw7vwWC0JwIia4/pub?w=960&h=720)
-![Login Page #2](https://docs.google.com/drawings/d/1PC5TRgSQ9AdijSn7-a4aj5vKwMQgvIgcUeOTerNcJ5o/pub?w=960&h=720)
-![Login Page #1](https://docs.google.com/drawings/d/1hyetyU1vO1pAZLVf4c1MCp_1Wabu5Eo0Nvij4KIzT7Q/pub?w=960&h=720)
-![Login Page #2](https://docs.google.com/drawings/d/1iZpbDWcgVpUNpShgyZTDdKgpuVC-deYAIggOPYTVtQ0/pub?w=960&h=720)
-![Login Page #1](https://docs.google.com/drawings/d/1o7oLIIUpHQe4RAvDkvZaky7BiI1BhFp5aKdsUeGWxL0/pub?w=960&h=720)
-![Login Page #2](https://docs.google.com/drawings/d/1leDDu3AcUhLgYSoSJ6LC9XAtFSaFDcgu0T8NjXO8SiM/pub?w=960&h=720)
-![Login Page #2](https://docs.google.com/drawings/d/1mAsO3XwCgy9NRNnW_0psuQv5atiCsFJcLDPJBDPwSjg/pub?w=960&h=720)
-![Login Page #1](https://docs.google.com/drawings/d/12PpZp9-poZOF74yQ7Fc8Ud0mjK7mcR0xP3t_DWcBNL4/pub?w=960&h=720)
+
+| ![Login Page #1](https://docs.google.com/drawings/d/1FrrRMFAXbGWojnW8QBG-zra1mA0u7Kw7vwWC0JwIia4/pub?w=960&h=720) |
+| --- |
+| In the battle room page the tutor is able to view their avatar, along with the avatars of the students involved in the battle. The students and tutor can communicate through the chat box, and there is a list of each student by name. The interactive whiteboard functions the same, however may be expanded to aid in composing questions for the tutor. |
+
+| ![Login Page #2](https://docs.google.com/drawings/d/1PC5TRgSQ9AdijSn7-a4aj5vKwMQgvIgcUeOTerNcJ5o/pub?w=960&h=720) |
+| --- |
+| The interactive whiteboard is expanded into an overlay over the rest of the elements of the page that can be contracted to return to the previous page and access the other elements once more. |
+
+| ![Login Page #1](https://docs.google.com/drawings/d/1hyetyU1vO1pAZLVf4c1MCp_1Wabu5Eo0Nvij4KIzT7Q/pub?w=960&h=720) |
+| --- |
+| Each student is shown in the list by name, along with the subgroup they belong to. The tutor may select students to direct the question to in this list. Once the tutor has selected students to direct the question composed on the interactive whiteboard to, the attack button appears to allow students to answer the question. |
+
+| ![Login Page #2](https://docs.google.com/drawings/d/1iZpbDWcgVpUNpShgyZTDdKgpuVC-deYAIggOPYTVtQ0/pub?w=960&h=720) |
+| --- |
+| While the students are preparing their answers on each subgroup's respective interactive whiteboard, the tutor may toggle through to observe their work, and the student avatars update accordingly to reflect the selected subgroup's interactive whiteboard. |
+
+| ![Login Page #1](https://docs.google.com/drawings/d/1o7oLIIUpHQe4RAvDkvZaky7BiI1BhFp5aKdsUeGWxL0/pub?w=960&h=720) |
+| --- |
+| Once the students have submitted their subgroup's interactive whiteboard, the tutor may rank the correctness of the answer, which will convene experience points to the students in the subgroup based on effectiveness. When the tutor has assigned a rank to each subgroup, the tutor may click on the grade button to send the rankings out to each subgroup. |
+
+| Mockup | Description |
+| --- | --- |
+| ![Login Page #2](https://docs.google.com/drawings/d/1leDDu3AcUhLgYSoSJ6LC9XAtFSaFDcgu0T8NjXO8SiM/pub?w=960&h=720) | Grade interactive whiteboards display the effectiveness as an overlay. The tutor may then compose another question. |
+| ![Login Page #2](https://docs.google.com/drawings/d/1mAsO3XwCgy9NRNnW_0psuQv5atiCsFJcLDPJBDPwSjg/pub?w=960&h=720) | Previously answered questions and their answers will be pushed up and the tutor may scroll back to inspect them. |
+| ![Login Page #1](https://docs.google.com/drawings/d/12PpZp9-poZOF74yQ7Fc8Ud0mjK7mcR0xP3t_DWcBNL4/pub?w=960&h=720) | Students subgroups and their respective scores are displayed in a summary at the end of the battle. |
 
 ###Student
 ![Login Page #2](https://docs.google.com/drawings/d/1Iy2JIQksPLBTRGuR-XeaU6gUjiYDtZzF50qiJuFsUM0/pub?w=960&h=720)
