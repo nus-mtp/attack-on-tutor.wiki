@@ -80,18 +80,29 @@ This legend provides a breakdown of the colours used to represent each element a
 
 | Mockup | Description |
 | --- | --- |
-| ![Login Page #2](https://docs.google.com/drawings/d/1leDDu3AcUhLgYSoSJ6LC9XAtFSaFDcgu0T8NjXO8SiM/pub?w=960&h=720) | Grade interactive whiteboards display the effectiveness as an overlay. The tutor may then compose another question. |
+| ![Login Page #2](https://docs.google.com/drawings/d/1leDDu3AcUhLgYSoSJ6LC9XAtFSaFDcgu0T8NjXO8SiM/pub?w=960&h=720) | Graded interactive whiteboards display the effectiveness as an overlay. The tutor may then compose another question. |
 | ![Login Page #2](https://docs.google.com/drawings/d/1mAsO3XwCgy9NRNnW_0psuQv5atiCsFJcLDPJBDPwSjg/pub?w=960&h=720) | Previously answered questions and their answers will be pushed up and the tutor may scroll back to inspect them. |
-| ![Login Page #1](https://docs.google.com/drawings/d/12PpZp9-poZOF74yQ7Fc8Ud0mjK7mcR0xP3t_DWcBNL4/pub?w=960&h=720) | Students subgroups and their respective scores are displayed in a summary at the end of the battle. |
+| ![Login Page #1](https://docs.google.com/drawings/d/12PpZp9-poZOF74yQ7Fc8Ud0mjK7mcR0xP3t_DWcBNL4/pub?w=960&h=720) | Subgroups and their respective scores are displayed in a summary at the end of the battle. The tutor may then end the battle session and return to the lobby. |
 
 ###Student
-![Login Page #2](https://docs.google.com/drawings/d/1Iy2JIQksPLBTRGuR-XeaU6gUjiYDtZzF50qiJuFsUM0/pub?w=960&h=720)
-![Login Page #1](https://docs.google.com/drawings/d/1ukEFe3tqN_edmERLHvMQ8iL2cVQWiAn6H9nSgP-106w/pub?w=960&h=720)
-![Login Page #2](https://docs.google.com/drawings/d/1DSgYjgDNWfSyLP-FuHv_TOrL3U3nQSvxtsezUuniNeQ/pub?w=960&h=720)
-![Login Page #1](https://docs.google.com/drawings/d/1uOiQIcj7j1eF56XaOMDkYNMDiwTi8wY8oRt0PMvqqjY/pub?w=960&h=720)
-![Login Page #2](https://docs.google.com/drawings/d/1u3tMyrIJ-iFIPUcW7MoqRg9R9B-6hDrAAMtwBL-S_Hg/pub?w=960&h=720)
-![Login Page #2](https://docs.google.com/drawings/d/1H0mU53oStmSackO2vWp3GaUv8lVAk9_eCahd1M77sTw/pub?w=960&h=720)
-![Login Page #1](https://docs.google.com/drawings/d/1dzXhP7xC_wh8eYTbb_mwOWrjrLVwKROKLXoofDexEkk/pub?w=960&h=720)
+| ![Login Page #2](https://docs.google.com/drawings/d/1Iy2JIQksPLBTRGuR-XeaU6gUjiYDtZzF50qiJuFsUM0/pub?w=960&h=720) |
+| --- |
+| The battle room page for students contains largely the same elements. Students are able to access and utilise their interactive whiteboard as the tutor prepares their own, and an indication is given on the tutor's interactive whiteboard to let students know the question is still being composed. |
+
+| Mockup | Description |
+| --- | --- |
+| ![Login Page #1](https://docs.google.com/drawings/d/1ukEFe3tqN_edmERLHvMQ8iL2cVQWiAn6H9nSgP-106w/pub?w=960&h=720) |  Students may expand both their own whiteboard and the tutor's. |
+| ![Login Page #2](https://docs.google.com/drawings/d/1DSgYjgDNWfSyLP-FuHv_TOrL3U3nQSvxtsezUuniNeQ/pub?w=960&h=720) | When the tutor has finished composing, students may send their complete answers to the tutor for ranking. |
+| ![Login Page #1](https://docs.google.com/drawings/d/1uOiQIcj7j1eF56XaOMDkYNMDiwTi8wY8oRt0PMvqqjY/pub?w=960&h=720) | While the tutor is grading each interactive whiteboard students are shown a notification. |
+
+| ![Login Page #2](https://docs.google.com/drawings/d/1u3tMyrIJ-iFIPUcW7MoqRg9R9B-6hDrAAMtwBL-S_Hg/pub?w=960&h=720) |
+| --- |
+| When the tutor has finished ranking all the interactive whiteboards for each subgroup, the students may then be able to see the interactive whiteboards of all the other subgroups engaged in the battle, and the respective effectiveness given by the tutor to access the answers. |
+
+| Mockup | Description |
+| --- | --- |
+| ![Login Page #2](https://docs.google.com/drawings/d/1H0mU53oStmSackO2vWp3GaUv8lVAk9_eCahd1M77sTw/pub?w=960&h=720) | Similar to the tutor's battle room page, all previous interactive whiteboards are pushed up and may be scrolled to. |
+| ![Login Page #1](https://docs.google.com/drawings/d/1dzXhP7xC_wh8eYTbb_mwOWrjrLVwKROKLXoofDexEkk/pub?w=960&h=720) | A summary of experience and levels gained for the battle is shown in an overlay to students. |
 
 
 
