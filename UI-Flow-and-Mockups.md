@@ -5,9 +5,13 @@ Mockups for each page with the essential functions represented by blocks. Each s
 ##Legend
 
 
-| This legend provides a breakdown of the colours used to represent each element and their context. Panels are coloured pale blue and represent the background of the page. Buttons are violet and are interactive elements on the page that users may click on. Frames are in green and represent sub-elements on the page. Notifications are in red and are used to catch the user attention. Input fields are in yellow and may have text written within. |
-| --- |
-| ![Login Page #1](https://docs.google.com/drawings/d/1bINq9_SbwQIF89q86pLFqaOoPJh36lpI4atBqf1pjcY/pub?w=961&h=460) |
+This legend provides a breakdown of the colours used to represent each element and their context.
+![Login Page #1](https://docs.google.com/drawings/d/1bINq9_SbwQIF89q86pLFqaOoPJh36lpI4atBqf1pjcY/pub?w=961&h=460)
+* Panels are coloured pale blue and represent the background of the page.
+* Buttons are violet and are interactive elements on the page that users may click on.
+* Frames are in green and represent sub-elements on the page. 
+* Notifications are in red and are used to catch the user attention.
+* Input fields are in yellow and may have text written within.
 
 ##Login Page
 | Mockup | Description |
