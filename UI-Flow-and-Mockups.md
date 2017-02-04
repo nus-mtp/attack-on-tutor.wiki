@@ -7,17 +7,27 @@ Mockups for each page with the essential functions represented by blocks. Each s
 This legend provides a breakdown of the colours used to represent each element and their context.
 
 ##Login Page
-![Login Page #1](https://docs.google.com/drawings/d/1cUOHNp-y8On2iTBlFeQa_Z-vkCjogszzWi9NdZuTHbQ/pub?w=960&h=720)
-![Login Page #2](https://docs.google.com/drawings/d/1yxFhHr4rvhdz2JPsZHrs7AelEI2GF2yZ0SUy_x6iKGM/pub?w=960&h=720)
+| Mockup | Description |
+| --- | --- |
+| ![Login Page #1](https://docs.google.com/drawings/d/1cUOHNp-y8On2iTBlFeQa_Z-vkCjogszzWi9NdZuTHbQ/pub?w=960&h=720) | Both students and tutors log in with their existing IVLE accounts to get the relevant data out. |
+| ![Login Page #2](https://docs.google.com/drawings/d/1yxFhHr4rvhdz2JPsZHrs7AelEI2GF2yZ0SUy_x6iKGM/pub?w=960&h=720) | On log-in failure there is a notification to prompt the user to try again. |
 
 ##Dashboard Page
 ###Tutor
-![Dashboard Tutor Page #1](https://docs.google.com/drawings/d/1vKM07Xq01iJXkyYSlfVgnLzkdaDRivJshDdbc7AG9l8/pub?w=960&h=720)
-![Dashboard Tutor Page #2](https://docs.google.com/drawings/d/1FIjbzJjqhMm_S_mjt0nD_21qqHNIdy_0PGZD7zzzlg8/pub?w=960&h=720)
-![Dashboard Tutor Page #3](https://docs.google.com/drawings/d/1nt_OQac0adMC9q-9Eyrdo3-6Adyvsj-bDu28KJYrjWk/pub?w=960&h=720)
-![Dashboard Tutor Page #4](https://docs.google.com/drawings/d/1UDJBqyoicXRXTt5CSEDFZ84wIk95stTEXKtvpH7wu2s/pub?w=960&h=720)
-![Dashboard Tutor Page #5](https://docs.google.com/drawings/d/1Fc1BcMlqm03v0CQXvXOtcEpKDZi6-p-zJE3DNnpTfMs/pub?w=960&h=720)
-![Dashboard Tutor Page #6](https://docs.google.com/drawings/d/1HI9dMDomuCalfR8pZ_JrpqlhkKz0gTyzzkrG-nQNMBs/pub?w=960&h=720)
+| Mockup | Description |
+| --- | --- |
+| ![Dashboard Tutor Page #1](https://docs.google.com/drawings/d/1vKM07Xq01iJXkyYSlfVgnLzkdaDRivJshDdbc7AG9l8/pub?w=960&h=720) | The tutor is presented with a wardrobe for avatar customisation and a list of modules drawn from IVLE. |
+| ![Dashboard Tutor Page #2](https://docs.google.com/drawings/d/1FIjbzJjqhMm_S_mjt0nD_21qqHNIdy_0PGZD7zzzlg8/pub?w=960&h=720) | Clicking on a module in the list expands out a list of tutorial groups that the tutor is tutoring. |
+| ![Dashboard Tutor Page #3](https://docs.google.com/drawings/d/1nt_OQac0adMC9q-9Eyrdo3-6Adyvsj-bDu28KJYrjWk/pub?w=960&h=720) | Clicking on a tutorial group in the list expands out the sub-groups within the tutorial group, if any. |
+| ![Dashboard Tutor Page #4](https://docs.google.com/drawings/d/1UDJBqyoicXRXTt5CSEDFZ84wIk95stTEXKtvpH7wu2s/pub?w=960&h=720) | The tutor is able to create new subgroups, or select existing subgroups. |
+
+| ![Dashboard Tutor Page #5](https://docs.google.com/drawings/d/1Fc1BcMlqm03v0CQXvXOtcEpKDZi6-p-zJE3DNnpTfMs/pub?w=960&h=720) |
+| --- |
+| Clicking on the create new subgroup button opens up this overlay with additional details for creating a subgroup. The tutor is able to name the subgroup, view a list of students and the subgroups they currently belong to (if any) and add or remove them to the current subgroup. The tutor is also able to input a size in the Random Size Input field that will randomly sort students into subgroups of the desired size. |
+
+| ![Dashboard Tutor Page #6](https://docs.google.com/drawings/d/1HI9dMDomuCalfR8pZ_JrpqlhkKz0gTyzzkrG-nQNMBs/pub?w=960&h=720) |
+| --- |
+| Clicking on an existing subgroup opens up this overlay, allowing the tutor to rename, add or remove students from the subgroup, delete the subgroup, and open up the lobby page. |
 
 ###Student
 ![Dashboard Student Page #1](https://docs.google.com/drawings/d/1iRKfxtCxsHeg__aQ13FArvvOMb51EO5F3mGj8OpqTa4/pub?w=960&h=720)
