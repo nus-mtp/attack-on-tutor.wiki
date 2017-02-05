@@ -1,0 +1,1 @@
+![Architecture Diagram](https://docs.google.com/drawings/d/1TtftbS8JEuM4CirN5QayOM0cPJ7wf-9FeISyaPiinYE/pub?w=1121&h=700)
