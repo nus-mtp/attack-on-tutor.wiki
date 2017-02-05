@@ -1,8 +1,8 @@
 ###Table of Contents
 
-**1.** [Introduction](https://github.com/nus-mtp/e-tutorial/wiki/1.-Introduction)
+1. [Introduction](https://github.com/nus-mtp/e-tutorial/wiki/1.-Introduction)
 
-**2.** **Software Requirements**
+2. Software Requirements
 
     2.1. [Functional Requirements](https://github.com/nus-mtp/e-tutorial/wiki/2.1.-Functional-Requirements)
 
@@ -10,7 +10,7 @@
 
     2.3. [Abuser Stories](https://github.com/nus-mtp/e-tutorial/wiki/2.3.-Abuser-Stories)
 
-**3.** **Software Design**
+3. Software Design
 
     3.1. [User Interface Mockups](https://github.com/nus-mtp/e-tutorial/wiki/3.1.-UI-Flow-and-Mockups)
 
