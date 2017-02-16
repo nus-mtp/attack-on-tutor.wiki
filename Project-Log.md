@@ -1,0 +1,55 @@
+# **Week 1**
+
+13th January 2017, Friday, 4pm - 6pm
+Official Formation of Group
+
+Week 2
+18th January 2017, Wednesday, 6pm - 12am
+Created Google Drive Folder
+Discussed about Gamification Idea
+19th January 2017, Thursday, 11am - 7pm
+Firmed Up Idea
+20th January 2017, Friday, 12am - 1am, 1pm - 4pm
+Firmed Up Idea 
+Created Survey
+
+Week 3
+24th January 2017, Tuesday, 10pm - 12am
+Finished Survey
+Disseminated Survey
+25th January 2017, Wednesday, 3pm - 5pm
+Referenced Reindeer’s Architecture
+Discussed about Survey Results
+Discussed about Requirements
+26th January 2017, Thursday, 3pm - 6pm
+Referenced Reindeer’s Architecture
+Discussed about Layout Flow
+Finished Layout Flow
+Finished Requirements
+Finished User Stories
+Finished Abuser Stories
+
+Week 4
+31st January 2017, Tuesday, 9pm - 11pm
+Created UI Diagrams
+1st February 2017, Wednesday, 2pm - 6pm
+Created UI Diagrams
+Examined Reindeer Project
+2nd February 2017, Thursday, 2pm - 6pm
+Created UI Diagrams
+Examined Reindeer Project
+4th February 2017, Saturday, 4pm - 9pm
+Created UI Diagrams
+Created Architecture Diagram
+Created ER Diagram
+
+Week 5
+8th February 2017, Wednesday, 3pm - 6pm
+Examined Reindeer Project
+9th February 2017, Thursday, 2pm - 6pm
+Examined Reindeer Project
+
+Week 6
+15th February 2017, Wednesday, 2pm - 6pm
+Changed the Project Layout
+16th February 2017, Thursday, 2pm - 6pm
