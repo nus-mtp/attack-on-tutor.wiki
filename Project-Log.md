@@ -1,17 +1,17 @@
 # **Week 1**
 
-13th January 2017, Friday, 4pm - 6pm
-Official Formation of Group
+| Date | Day | Time | Task |
+| --- | --- | --- | --- |
+| 13th January 2017 | Friday | 4pm - 6pm | Official Formation of Group
 
-Week 2
-18th January 2017, Wednesday, 6pm - 12am
-Created Google Drive Folder
-Discussed about Gamification Idea
-19th January 2017, Thursday, 11am - 7pm
-Firmed Up Idea
-20th January 2017, Friday, 12am - 1am, 1pm - 4pm
-Firmed Up Idea 
-Created Survey
+# **Week 2**
+| Date | Day | Time | Task |
+| --- | --- | --- | --- |
+| 18th January 2017 | Wednesday | 6pm - 12am | Created Google Drive Folder |
+| | | | Discussed about Gamification Idea |
+| 19th January 2017 | Thursday | 11am - 7pm | Firmed Up Idea |
+| 20th January 2017 | Friday | 12am - 1am, 1pm - 4pm | Firmed Up Idea |
+| | | | Created Survey |
 
 Week 3
 24th January 2017, Tuesday, 10pm - 12am
