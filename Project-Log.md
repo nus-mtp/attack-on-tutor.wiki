@@ -50,7 +50,8 @@
 | Date | Day | Time | Task |
 | --- | --- | --- | --- |
 | 15th February 2017 | Wednesday | 2pm - 6pm | Changed the Project Layout |
-| 16th February 2017 | Thursday | 2pm - 6pm | |
+| 16th February 2017 | Thursday | 2pm - 6pm | Creation of Game Mechanics |
+| 17th February 2017 | Friday | 2pm - 6pm | Creation of Chat System |
 
 # **Week 7**
 | Date | Day | Time | Task |
@@ -61,7 +62,7 @@
 # **Week 8**
 | Date | Day | Time | Task |
 | --- | --- | --- | --- |
-| 8th March 2017 | Wednesday | 2pm - 6pm |  |
+| 8th March 2017 | Wednesday | 2pm - 6pm | Implementation of Angular |
 | 9th March 2017 | Thursday | 2pm - 6pm |  |
 | 10th March 2017 | Friday | 2pm - 6pm |  |
 
