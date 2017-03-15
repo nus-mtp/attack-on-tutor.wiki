@@ -56,15 +56,15 @@
 # **Week 7**
 | Date | Day | Time | Task |
 | --- | --- | --- | --- |
-| 22nd February 2017 | Wednesday | 2pm - 6pm | Started  |
-| 23rd February 2017 | Thursday | 2pm - 6pm | |
+| 22nd February 2017 | Wednesday | 2pm - 6pm | Started on Authentication |
+| 23rd February 2017 | Thursday | 2pm - 6pm | Implementation of Chat System |
 
 # **Week 8**
 | Date | Day | Time | Task |
 | --- | --- | --- | --- |
 | 8th March 2017 | Wednesday | 2pm - 6pm | Implementation of Angular |
-| 9th March 2017 | Thursday | 2pm - 6pm |  |
-| 10th March 2017 | Friday | 2pm - 6pm |  |
+| 9th March 2017 | Thursday | 2pm - 6pm | Creation of Lobby |
+| 10th March 2017 | Friday | 2pm - 6pm | Compilation of Work |
 
 # **Week 9**
 | Date | Day | Time | Task |
