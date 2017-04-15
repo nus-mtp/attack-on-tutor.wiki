@@ -1,6 +1,6 @@
 Jakob Nielsen's Usability Heuristics
 * Visibility of System Status
-** Test
+    * Test
 * Match between System and the Real World
 * User Control and Freedom
 * Consistency and Standards
