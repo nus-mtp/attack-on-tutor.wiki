@@ -1,4 +1,4 @@
-###Table of Contents
+Table of Contents
 
 1.  [Introduction](https://github.com/nus-mtp/e-tutorial/wiki/1.-Introduction)
 
