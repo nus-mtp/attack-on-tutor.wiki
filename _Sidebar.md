@@ -7,7 +7,7 @@ Table of Contents
     * 3.2. [Non-Functional Requirements](https://github.com/nus-mtp/e-tutorial/wiki/3.2.-Non-Functional-Requirements)
     * 3.3. [Abuser Stories](https://github.com/nus-mtp/e-tutorial/wiki/3.3.-Abuser-Stories)
 4.  Software Design
-    * 4.1. [User Interface](https://github.com/nus-mtp/e-tutorial/wiki/4.1.-UI-Flow-and-Mockups)
+    * 4.1. [User Interface](https://github.com/nus-mtp/attack-on-tutor/wiki/4.1.-User-Interface)
     * 4.2. [Software Architecture](https://github.com/nus-mtp/e-tutorial/wiki/4.2.-Software-Architecture)
     * 4.3. [Database Design](https://github.com/nus-mtp/e-tutorial/wiki/4.3.-Database-Design)
 5.  Usability
