@@ -1,7 +1,7 @@
 Table of Contents
 
 1. [Introduction](https://github.com/nus-mtp/e-tutorial/wiki/1.-Introduction)
-2. Getting Started
+2. [Getting Started](https://github.com/nus-mtp/attack-on-tutor/wiki/Getting-Started)
 3. Software Requirements
     * 3.1. [Functional Requirements](https://github.com/nus-mtp/e-tutorial/wiki/2.1.-Functional-Requirements)
     * 3.2. [Non-Functional Requirements](https://github.com/nus-mtp/e-tutorial/wiki/2.2.-Non-Functional-Requirements)
@@ -11,5 +11,5 @@ Table of Contents
     * 4.2. [Software Architecture](https://github.com/nus-mtp/e-tutorial/wiki/3.2.-Software-Architecture)
     * 4.3. [Database Design](https://github.com/nus-mtp/e-tutorial/wiki/3.3.-Database-Design)
 5.  Usability
-    [Nielsen's 10 Hueristics Evaluation](https://github.com/nus-mtp/attack-on-tutor/wiki/4.1-Nielsen's-10-Hueristics-Evaluation)
-6.  [Project Log](https://github.com/nus-mtp/e-tutorial/wiki/Project-Log)
+    * [Nielsen's 10 Hueristics Evaluation](https://github.com/nus-mtp/attack-on-tutor/wiki/4.1-Nielsen's-10-Hueristics-Evaluation)
+6.  * [Project Log](https://github.com/nus-mtp/e-tutorial/wiki/Project-Log)
