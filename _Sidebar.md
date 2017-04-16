@@ -1,6 +1,6 @@
 Table of Contents
 
-1. [Introduction](https://github.com/nus-mtp/e-tutorial/wiki/1.-Introduction)
+1. [Introduction](https://github.com/nus-mtp/e-tutorial/wiki/)
 2. [Getting Started](https://github.com/nus-mtp/attack-on-tutor/wiki/Getting-Started)
 3. Software Requirements
     * 3.1. [Functional Requirements](https://github.com/nus-mtp/e-tutorial/wiki/3.1.-Functional-Requirements)
