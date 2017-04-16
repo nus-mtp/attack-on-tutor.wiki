@@ -20,6 +20,6 @@ Table of Contents
 
 4.  Usability
 
-    4.1. [Nielsen's 10 Hueristics]()
+    4.1. [Nielsen's 10 Hueristics Evaluation](https://github.com/nus-mtp/attack-on-tutor/wiki/4.1-Nielsen's-10-Hueristics-Evaluation)
 
 5.  [Project Log](https://github.com/nus-mtp/e-tutorial/wiki/Project-Log)
