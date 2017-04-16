@@ -1,4 +1,4 @@
-Table of Contents
+## Navigate
 
 1. [Introduction](https://github.com/nus-mtp/e-tutorial/wiki/)
 2. [Getting Started](https://github.com/nus-mtp/attack-on-tutor/wiki/2.-Getting-Started)
