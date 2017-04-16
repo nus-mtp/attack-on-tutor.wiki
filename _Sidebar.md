@@ -13,3 +13,5 @@ Table of Contents
 5.  Usability
     * [Nielsen's 10 Hueristics Evaluation](https://github.com/nus-mtp/attack-on-tutor/wiki/4.1-Nielsen's-10-Hueristics-Evaluation)
 6.  * [Project Log](https://github.com/nus-mtp/e-tutorial/wiki/Project-Log)
+7.  Archive
+    * 7.1. [Initial User Interface Mockups](https://github.com/nus-mtp/e-tutorial/wiki/4.1.-UI-Flow-and-Mockups)
