@@ -18,4 +18,8 @@ Table of Contents
 
     3.3. [Database Design](https://github.com/nus-mtp/e-tutorial/wiki/3.3.-Database-Design)
 
-4. [Project Log](https://github.com/nus-mtp/e-tutorial/wiki/Project-Log)
+4.  Usability
+
+    4.1. [Nielsen's 10 Hueristics]()
+
+5.  [Project Log](https://github.com/nus-mtp/e-tutorial/wiki/Project-Log)
