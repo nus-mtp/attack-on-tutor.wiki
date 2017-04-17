@@ -13,6 +13,7 @@
 5.  Usability
     * 5.1. [Nielsen's 10 Hueristics Evaluation](https://github.com/nus-mtp/attack-on-tutor/wiki/5.1-Nielsen's-10-Hueristics-Evaluation)
     * 5.2. [Think Aloud Protocol](https://github.com/nus-mtp/attack-on-tutor/wiki/5.2-Think-Aloud-Protocol)
+    * 5.3. [System Usability Survey](https://github.com/nus-mtp/attack-on-tutor/wiki/5.3-System-Usability-Survey)
 6.  [Project Log](https://github.com/nus-mtp/e-tutorial/wiki/Project-Log)
 7.  Archive
     * 7.1. [Initial User Interface Mockups](https://github.com/nus-mtp/attack-on-tutor/wiki/7.1.-Initial-UI-Flow-and-Mockups)
