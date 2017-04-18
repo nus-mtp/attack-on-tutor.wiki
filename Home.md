@@ -1,6 +1,7 @@
 # **Welcome to the Attack on Tutor Wiki!**
 
 [![Attack on Tutor](https://github.com/nus-mtp/attack-on-tutor/blob/master/docs/screenshots/splash.png)](http://www.youtube.com/watch?v=rpPV8LwL3_s&feature=youtu.be "Attack on Tutor")
+> Watch the video by clicking on the image above!
 
 ## What is Attack on Tutor?
 It is an e-tutorial system that taps on gamification to make online tutorials more interesting and interactive! Attack on Tutor taps on a battle system, where tutors pose as boss minions against the adventurer students; students can deal damage to the tutors, by answering questions that were posed by the latter, correctly. They can also don different avatars, bringing forth different looks that represent their inner adventurer!
