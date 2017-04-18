@@ -11,7 +11,7 @@
     * 4.2. [Software Architecture](https://github.com/nus-mtp/e-tutorial/wiki/4.2.-Software-Architecture)
     * 4.3. [Database Design](https://github.com/nus-mtp/e-tutorial/wiki/4.3.-Database-Design)
 5.  Usability
-    * 5.1. [Nielsen's 10 Hueristics Evaluation](https://github.com/nus-mtp/attack-on-tutor/wiki/5.1-Nielsen's-10-Hueristics-Evaluation)
+    * 5.1. [Nielsen's 10 Hueristics Evaluation](https://github.com/nus-mtp/attack-on-tutor/wiki/5.1-Nielsen's-10-Heuristics-Evaluation)
     * 5.2. [Think Aloud Protocol](https://github.com/nus-mtp/attack-on-tutor/wiki/5.2-Think-Aloud-Protocol)
     * 5.3. [System Usability Survey](https://github.com/nus-mtp/attack-on-tutor/wiki/5.3-System-Usability-Survey)
 6.  [Project Log](https://github.com/nus-mtp/e-tutorial/wiki/6.-Project-Log)
